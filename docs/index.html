@@ -1,0 +1,18 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Estante</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Estante">
+<meta name="theme-color" content="#14101a"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-192.png"><link rel="stylesheet" href="cel.css"></head><body>
+<div id="bg"></div>
+<main id="tela">
+  <header><button class="fb" id="bdia"></button><button class="fb ic" id="bset" aria-label="Ajustes"><svg viewBox="0 0 20 20"><path d="M3 6h7M14 6h3M3 14h3M10 14h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></svg></button></header>
+  <section id="mid"><div id="tabs" role="tablist"><button role="tab" data-m="foco">Foco</button><button role="tab" data-m="curta">Pausa curta</button><button role="tab" data-m="longa">Pausa longa</button></div>
+    <div id="ring"><svg viewBox="0 0 320 320"><circle cx="160" cy="160" r="157"/><path/></svg><time role="timer"></time><span id="sub"></span></div>
+    <button id="book"></button><p id="res" role="status"></p></section>
+  <nav aria-label="Controles"><button id="bnote" aria-label="Anotar um trecho"><svg viewBox="0 0 20 20"><path d="M12.800 4 16 7.200 7.500 15.700l-4 .8.8-4z"/></svg></button><button id="bstop" aria-label="Parar e marcar a página"><svg viewBox="0 0 20 20"><rect x="4.500" y="4.500" width="11" height="11" rx="2"/></svg></button><button id="bgo"></button><button id="bpick" aria-label="Trocar livro"><svg viewBox="0 0 20 20"><path d="M10 5.200C8.300 4 6 3.700 3 3.900v11.600c3-.2 5.300.1 7 1.300 1.700-1.200 4-1.500 7-1.300V3.900c-3-.2-5.300.1-7 1.300zm0 0v11.600"/></svg></button><button id="bmac" aria-label="Trocar dados com o Mac"><svg viewBox="0 0 20 20"><path d="M6.500 16V4.500M3.500 7.300l3-3 3 3M13.500 4v11.500M10.500 12.700l3 3 3-3"/></svg><i hidden></i></button></nav>
+</main>
+<div id="calm" hidden><time></time><span>Toque para voltar</span></div>
+<div id="pn" hidden></div><div id="toast" role="status" hidden></div>
+<input type="file" id="arq" hidden>
+<script src="cel.js"></script></body></html>
